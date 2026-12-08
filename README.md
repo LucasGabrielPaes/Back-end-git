@@ -5,7 +5,7 @@
 ## Estrutura do Projeto
 
 ```text
-biblioteca_api/
+Prova back end/
 ├── app.py
 ├── database.py
 ├── biblioteca.db
