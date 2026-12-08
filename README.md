@@ -1,6 +1,6 @@
 # API REST de Biblioteca — 4ª Menção (Desenvolvimento Back-End)
 
-**Autor:** Lucas Gabriel Paes
+**Autor:** Lucas Gabriel Paes Landim Sousa
 
 ## Estrutura do Projeto
 
